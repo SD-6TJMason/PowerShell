@@ -1,0 +1,24 @@
+name: VmWorkstation Backup
+
+on:
+  push:
+    paths:
+      - 'VmWorkstationBackup/**'
+      - '.github/workflows/vmworkstation-backup.yml'
+  pull_request:
+    paths:
+      - 'VmWorkstationBackup/**'
+      - '.github/workflows/vmworkstation-backup.yml'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - name: dotnet build
+        run: dotnet build VmWorkstationBackup/VmWorkstationBackup.sln
+      - name: dotnet test
+        run: dotnet test VmWorkstationBackup/VmWorkstationBackup.sln --no-build --verbosity normal

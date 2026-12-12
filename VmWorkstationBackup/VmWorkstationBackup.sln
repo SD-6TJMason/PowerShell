@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{D72FFBC3-905F-4C50-BF3E-8B0835DE534B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VmWorkstationBackup.Core", "src\VmWorkstationBackup.Core\VmWorkstationBackup.Core.csproj", "{52E745AF-4C20-43C3-9BAB-8D3C2E3F273E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VmWorkstationBackup.Cli", "src\VmWorkstationBackup.Cli\VmWorkstationBackup.Cli.csproj", "{0245884C-6407-400E-8368-B4473F073072}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{ED8A9160-C7F6-45BF-A878-1BA35833A889}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VmWorkstationBackup.Core.Tests", "tests\VmWorkstationBackup.Core.Tests\VmWorkstationBackup.Core.Tests.csproj", "{8A7584EB-B3B7-4850-9763-C0E0E2FD9EF7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VmWorkstationBackup.Gui", "src\VmWorkstationBackup.Gui\VmWorkstationBackup.Gui.csproj", "{85D22EBC-EFD3-4A93-A449-04BB7E9EDFDB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{52E745AF-4C20-43C3-9BAB-8D3C2E3F273E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52E745AF-4C20-43C3-9BAB-8D3C2E3F273E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52E745AF-4C20-43C3-9BAB-8D3C2E3F273E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52E745AF-4C20-43C3-9BAB-8D3C2E3F273E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0245884C-6407-400E-8368-B4473F073072}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0245884C-6407-400E-8368-B4473F073072}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0245884C-6407-400E-8368-B4473F073072}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0245884C-6407-400E-8368-B4473F073072}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8A7584EB-B3B7-4850-9763-C0E0E2FD9EF7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A7584EB-B3B7-4850-9763-C0E0E2FD9EF7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A7584EB-B3B7-4850-9763-C0E0E2FD9EF7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A7584EB-B3B7-4850-9763-C0E0E2FD9EF7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{85D22EBC-EFD3-4A93-A449-04BB7E9EDFDB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{85D22EBC-EFD3-4A93-A449-04BB7E9EDFDB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{85D22EBC-EFD3-4A93-A449-04BB7E9EDFDB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{85D22EBC-EFD3-4A93-A449-04BB7E9EDFDB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{52E745AF-4C20-43C3-9BAB-8D3C2E3F273E} = {D72FFBC3-905F-4C50-BF3E-8B0835DE534B}
+		{0245884C-6407-400E-8368-B4473F073072} = {D72FFBC3-905F-4C50-BF3E-8B0835DE534B}
+		{8A7584EB-B3B7-4850-9763-C0E0E2FD9EF7} = {ED8A9160-C7F6-45BF-A878-1BA35833A889}
+		{85D22EBC-EFD3-4A93-A449-04BB7E9EDFDB} = {D72FFBC3-905F-4C50-BF3E-8B0835DE534B}
+	EndGlobalSection
+EndGlobal
