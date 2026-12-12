@@ -1,0 +1,12 @@
+<Project>
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <Company>Tony Mason</Company>
+    <Product>VmWorkstation Backup</Product>
+    <Copyright>Copyright © Tony Mason</Copyright>
+    <Version>0.1.0</Version>
+  </PropertyGroup>
+</Project>

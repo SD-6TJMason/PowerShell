@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>VmWorkstationBackup.Cli</AssemblyName>
+    <RootNamespace>VmWorkstationBackup.Cli</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\VmWorkstationBackup.Core\VmWorkstationBackup.Core.csproj" />
+  </ItemGroup>
+
+</Project>
